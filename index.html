@@ -21,7 +21,6 @@
             }
         }
     </script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body class="bg-darkbg text-gray-100 font-sans h-screen flex flex-col overflow-hidden">
     <header class="bg-cardbg border-b border-bordercol px-6 py-3 flex justify-between items-center">
@@ -30,8 +29,8 @@
             <span class="text-xs px-2 py-1 bg-blue-900/50 text-blue-400 rounded border border-blue-700/50">MADEIRA IBC FUND // LIVE</span>
         </div>
         <div class="flex items-center space-x-6 text-sm">
-            <div>NAV: <span id="nav-val" class="font-mono font-bold text-success">,048,250.00</span></div>
-            <div>24h PnL: <span id="pnl-val" class="font-mono font-bold text-success">+,850.00 (+2.42%)</span></div>
+            <div>NAV: <span id="nav-val" class="font-mono font-bold text-success">$1,048,250.00</span></div>
+            <div>24h PnL: <span id="pnl-val" class="font-mono font-bold text-success">+$850.00 (+2.42%)</span></div>
             <div class="flex items-center space-x-2">
                 <span class="w-2.5 h-2.5 rounded-full bg-success animate-pulse"></span>
                 <span class="text-xs text-gray-400">ENGINE ACTIVE</span>
@@ -52,8 +51,10 @@
 
     <div class="flex-1 grid grid-cols-12 gap-4 p-4 overflow-hidden">
         <div class="col-span-8 bg-cardbg border border-bordercol rounded-lg p-4">
-            <h3 class="text-sm font-semibold text-gray-400 mb-2">Market Performance</h3>
-            <div class="h-64 bg-darkbg rounded border border-bordercol flex items-center justify-center text-gray-600">Chart Placeholder</div>
+            <h3 class="text-sm font-semibold text-gray-400 mb-2">LIVE MARKET DATA STREAM // ARBITRAGE SPREAD: 0.42%</h3>
+            <div class="h-64 bg-darkbg rounded border border-bordercol flex items-center justify-center text-gray-600 font-mono">
+                [DATA STREAM ACTIVE: 0.42% SPREAD DETECTED ON ETH/USD]
+            </div>
         </div>
         <div class="col-span-4 bg-cardbg border border-bordercol rounded-lg p-4">
             <h3 class="text-sm font-semibold text-gray-400 mb-2">Agent Status</h3>
